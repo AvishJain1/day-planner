@@ -9,7 +9,7 @@ import {
   fmtTime, fmtDuration, fmtClock, layoutColumns, snap, clamp, minutesNow, todayKey,
   escapeHtml, dayName, fromKey, monthName, prettyDate, nextFreeSlot,
 } from './util.js';
-import { icon, $$, toast, haptic } from './ui.js';
+import { icon, $$, toast, haptic, isSheetOpen } from './ui.js';
 import { undoToast } from './app-shared.js';
 
 let ctx = null; // {root, key, px, dayStart, dayEnd, handlers}
@@ -394,6 +394,7 @@ export function defaultStart(state, key = ctx?.key || todayKey()) {
 
 // Keyboard on a focused block: Enter opens, Space ticks, arrows move by 15 minutes.
 document.addEventListener('keydown', (e) => {
+  if (isSheetOpen() || e.target.closest?.('input, textarea, select, .sheet, .focus')) return;
   const el = document.activeElement?.closest?.('.block');
   if (!el || !ctx) return;
   const st = getState();

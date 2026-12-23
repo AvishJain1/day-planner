@@ -160,11 +160,11 @@ export function wireInbox(container, getDayKey, handlers) {
     const form = e.target.closest('[data-quick]');
     if (!form) return;
     e.preventDefault();
-    const text = form.t.value.trim();
+    const text = form.elements.t.value.trim();
     if (!text) return;
     const { title, duration } = parseQuick(text);
     handlers.addInbox(title, duration);
-    form.t.value = '';
+    form.elements.t.value = '';
     requestAnimationFrame(() => container.querySelector('[data-quick] input')?.focus());
   });
   container.addEventListener('click', (e) => {
