@@ -10,8 +10,6 @@ Free, works offline, installs to your home screen, and needs no account.
 
 [**Open Dayline →**](https://avishjain1.github.io/day-planner/)
 
-<img src="docs/screenshots/day-light.png" width="720" alt="Dayline day view with coloured blocks on a timeline">
-
 </div>
 
 ## Why
@@ -61,10 +59,6 @@ Paid planners lock the useful parts (repeating blocks, templates, calendar impor
 - Light and dark themes that follow your system, or pick one
 - Phone-first layout with a bottom tab bar; a side inbox on wide screens
 - Keyboard shortcuts on desktop (press `?` to see them)
-
-## Screenshots
-
-<!-- SCREENSHOTS -->
 
 ## Keyboard shortcuts
 
